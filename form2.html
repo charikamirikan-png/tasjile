@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form form</title>
+    <style>
+        body{
+            background: white;
+        }
+        fieldset{
+            direction: rtl;
+          padding: 40px;
+          width: 1050px;
+          margin-left: 160px;
+          padding-top: 20px;
+          margin-top: 50px;
+          background: whitesmoke;
+        }
+        .bn label{
+            color: gray;
+            padding: 10px;
+            font-size: 20px;
+            padding: 10px;
+        }
+        .hj input{
+            margin: 10px;
+            margin-right: 100px;
+            width: 200px;
+        }
+        .ty input{
+            margin: 10px;
+            margin-right: 120px;
+            width: 200px;
+        }
+        .hj label{
+            margin-right: 20px;
+        }
+        .ty label{
+            margin-right: 20px;
+
+        }
+        .df input{
+            margin-right: 100px;
+            padding: 20px;
+        }        
+        .df label{
+            margin: 20px;
+        }  
+        .rd input{
+            margin: 10px;
+            margin-right: 50px;
+            max-width: 300px;
+        }  
+        .rd label{
+            margin-right: 15px;
+        }
+        .phon input{
+            width: 200px;
+        }
+        legend{
+            font-family: sans-serif;
+            font-size: 18px;
+            color: firebrick;
+            border: 2px solid gray;
+            border: 1px solid blue;
+
+        }
+        button{
+            margin-right: 100px;
+            color: beige;
+            background: greenyellow;
+            border: none;
+            font-size: 20px;
+            width: 100px;
+            margin-top: 50px;
+        }
+
+        button:hover{
+        box-shadow: 0 0 5px #2dff1e,
+         0  0  25px #2dff1e,
+         0  0  50px #2dff1e,
+         0  0  100px #2dff1e; 
+        }
+
+        .lo input{
+            width: 30px;
+            margin-right: 10px;
+            margin: 20px;
+        }
+        span{
+            color: red;
+        }
+        h2{
+            text-align: center;
+        }
+        h3{
+            text-align: center;
+            color: aqua;
+        }
+        .login_form #nome_error
+        {
+            margin-top: 5px;
+            font-size: 15px;
+            color:red;
+            display: none;
+            margin-right: 250px;
+        }
+        .login_form #pre_error{
+            margin-top: 5px;
+            font-size: 15px;
+            color:red;
+            display: none;
+            text-align: center;
+            margin-right: 550px;
+        }
+        img{
+            width: 15%;
+            height: 15%;
+            border-radius: 60%;
+            object-fit: cover;
+            offset-position: center;
+            background: fuchsia;
+            margin-left: 100px;
+          padding: 8px;
+        }
+
+        @media print {
+  /* جعل الطباعة في الوسط */
+  body {
+    font-size: 12pt;
+    margin-right: 70%;
+    width: 400%;
+  }
+  h2, h3{
+    width: 30%;
+  }
+  /* إخفاء الصور */
+  img {
+    display: none;
+  }
+  /* إخفاء الأزرار */
+  button {
+    display: none;
+  }
+  /* تحسين تنسيق الحقول */
+  fieldset {
+    page-break-inside: avoid;
+  }
+}
+
+
+    </style>
+</head>
+<body>
+    <h2>بسم الله الرحمن الرحيم</h2>
+    <h2>قل هو الله احد الله الصمد لم يلد ولم يولد ولم يكن له كفؤا احد</h2>
+    <h3>اللهم انصراخواننا في فلسطين</h3>
+    <img src="img/10.webp" alt="">
+    <img src="img/10.webp" alt="">
+    <img src="img/10.webp" alt="">
+    <img src="img/10.webp" alt="">
+
+
+    <form class="login_form" action="دمنات.html" method="post" name="form" onSubmit="return validated()">
+        <div id="data">
+            <fieldset>
+                <legend>البيانات الاساسية</legend>
+                <div class="bn">
+                <div class="hj">
+                <label for="label">الاسم الشخصي :<span>*</span></label>
+                <input type="nome" name="nome">
+            <div id="nome_error">من فضلك ادخل الاسم الشخصي </div>
+                <label for="label">الاسم العائلي:<span>*</span></label>
+                <input type="prenome" name="prenome">
+            <div id="pre_error">من فضلك ادخل الاسم العائلي</div>
+                </div>
+
+                <div class="ty">
+                <label for="label">الاسم الاب:<span>*</span></label>
+                <input type="text" name="text">
+                <label for="label">الاسم الام:<span>*</span></label>
+                <input type="text" name="text">
+                </div>
+                
+                <div class="df">
+                <label for="label">نوع الهوية:<span>*</span></label>
+                <input type="radio" name="cart">بطاقة احوال
+                <input type="radio" name="cart">إقامة
+                </div>
+
+                <div class="rd">
+                    <label for="label">رقم الهوية/ رقم الاقامة:<span>*</span></label>
+                    <input type="text" name="text">
+                    <label for="label">الجنس:</label>
+                    <input type="radio" name="six">ذكر
+                    <input type="radio" name="six">أنثى
+                    </div>
+
+                    <div class="hj">
+                        <label for="label">الرمز البريد:<span>*</span></label>
+                        <input type="number" name="number">
+                        
+                        <label for="label">المدينة:</label>
+                        <select name="nationality">
+                        <option selected="selected">الدار البيضاء</option>
+                        <option value="tanga">طنجة</option>
+                        <option value="damenat">دمنات</option>
+                        <option value="azilal">أزيلا</option>
+                        <option value="bnimllal">بني ملال</option>
+                        
+                    </select>
+
+                            <label for="label">الجنسية:<span>*</span></label>
+                        <select name="nationality">
+                                <option selected="selected">المغرب</option>
+                                <option value="faranca">فرنسا</option>
+                                <option value="lybya">ليبيا</option>
+                                <option value="isppanya">اسبانيا</option>
+                                <option value="britanya">بريطانيا</option>
+                            </select>
+                            
+                            </div>
+                
+                        </fieldset>
+                        <fieldset>
+                            <legend>بيانات التواصل</legend>
+                            <div class="bn">
+                            <div class="phon">
+                            <div class="hj">
+                            <label for="label">الجوال:</label>
+                            <input type="number" name="number">
+                            <label for="label">الهاتف:<span>*</span></label>
+                            <input type="number" name="number">
+                            </div>
+            
+                            <div class="hj">
+                            <label for="label">الفاكس:</label>
+                            <input type="number" name="number">
+                            <label for="label">البريد الاكتروني:<span>*</span></label>
+                            <input type="email" name="email">
+                            
+                        </div>
+                            </div>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>بيانات المؤهل العلمي</legend>
+                            <div class="bn">
+                            <div class="lo">
+                            <label for="label">التخصص:</label>
+                            <input type="radio" name="moha">محاسبات
+                            <input type="radio" name="moha">أخرى
+                            </div>
+
+                            <div class="lo">
+                            <label for="label">المؤهل العلمي:</label>
+                            <input type="radio" name="radio">البكالوريا
+                            <input type="radio" name="radio">الاجازة
+                            <input type="radio" name="radio">ماجستير
+                            <input type="radio" name="radio">أخرى
+                            </div>
+
+                            <div class="hj">
+                            <label for="label">اسم الجامعة:</label>
+                            <input type="text" name="text">
+                            </div>
+                            </div>
+                            
+            </div>
+            <button type="Submit">موافق</button>
+
+
+            <button type="button" onclick="window.print()">طباعة الصفحة</button>
+
+
+        </form>
+            </fieldset>
+    <script>
+
+
+function printPage() {
+  window.print();
+}
+
+
+        var nome = document.forms['form']['nome'];
+        var prenome = document.forms['form']['prenome'];
+
+        //var password = "omar";
+        //if(input_pass == password){
+        //document.write("hgy" + password);
+        //}else{
+          //  alert("error");
+       // }
+        var nome_error = document.getElementById('nome_error');
+        var pre_error = document.getElementById('pre_error');
+        nome.addEventListener('textInput', nome_Verify);
+        prenome.addEventListener('textInput', pre_Verify);
+
+        function validated(){
+            if (nome.value.length < 9) {
+                nome.style.border = "2px solid red";
+                nome_error.style.display= "block";
+                nome.focus();
+                return false;
+            }
+            if (prenome.value.length < 6) {
+                prenome.style.border = "2px solid red";
+                pre_error.style.display= "block";
+                prenome.focus();
+                return false;
+            }
+        }
+        function nome_Verify(){
+            if (nome.value.length >= 8) {
+                nome.style.border = "2px solid green";
+                nome_error.style.display= "none";
+                return true;
+            }
+        }
+        function pre_Verify(){
+            if (prenome.value.length >= 9){
+                prenome.style.border = "2px solid green";
+                pre_error.style.display= "none";
+                return true;
+            }
+        }
+        </script>
+</body>
+</html>
